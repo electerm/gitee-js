@@ -4,6 +4,8 @@
 
 Gitee gist API wrapper. [api docs](https://gitee.com/api/v5/swagger#/postV5Gists).
 
+[Electerm documentation](https://docs.electerm.org)
+
 ## Installation
 
 ### Node.js
